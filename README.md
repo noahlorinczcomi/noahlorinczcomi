@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm a statistical geneticist who builds tools for hard scientific questions, mostly about finding drug targets using human genetics.
+I'm a statistical geneticist who builds tools for hard scientific questions, mostly about finding drug targets.
 
 My [PhD in Epidemiology & Biostatistics](http://rave.ohiolink.edu/etdc/view?acc_num=case1711529919114552) focused on Mendelian randomization. One result was [**MRBEE**](https://doi.org/10.1016/j.xhgg.2024.100290), a bias-corrected multivariable MR method, which was named a Top 10 paper in *AJHG* and *HGG Advances* (2024–2025).
 
